@@ -321,12 +321,12 @@
   {
     "date": "2026-12-06",
     "market_usd": 5240.0,
-    "market_krw": 3.9736,
+    "market_krw": 3.9731,
     "cbm_market_usd": 3660.0,
-    "cbm_market_krw": 2.7754,
+    "cbm_market_krw": 2.7751,
     "remit_usd": 3926.19,
-    "remit_krw": 2.9773,
+    "remit_krw": 2.977,
     "cbm_ref_usd": 2100.0,
-    "cbm_ref_krw": 1.5925
+    "cbm_ref_krw": 1.5923
   }
 ]
