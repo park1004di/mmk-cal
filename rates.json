@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "card": {
     "usdKrw": 1318.9,
     "feePct": 2.5
@@ -9,8 +9,8 @@
       "key": "market",
       "name": "환전소 예상 환율",
       "desc": "현지 환전소 적용 예상 환율",
-      "mmkPerUsd": 5240.0,
-      "mmkPerKrw": 3.973
+      "mmkPerUsd": 5230.0,
+      "mmkPerKrw": 3.9654
     },
     {
       "key": "cbm_market",
