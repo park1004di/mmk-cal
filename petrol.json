@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-17T09:02:12+06:30",
+  "updated_at": "2026-12-18T13:52:22+06:30",
   "region": "Yangon",
   "items": [
     {
       "code": "diesel",
       "name": "Diesel",
-      "rate": 3620.0,
-      "change": 0.0
+      "rate": 3565.0,
+      "change": -55.0
     },
     {
       "code": "premium-diesel",
       "name": "Premium Diesel",
-      "rate": 4400.0,
-      "change": 0.0
+      "rate": 4340.0,
+      "change": -60.0
     },
     {
       "code": "ron92",
       "name": "92 RON Octane",
-      "rate": 3260.0,
-      "change": 0.0
+      "rate": 3310.0,
+      "change": 50.0
     },
     {
       "code": "ron95",
       "name": "95 RON Octane",
-      "rate": 3345.0,
-      "change": 0.0
+      "rate": 3430.0,
+      "change": 85.0
     }
   ],
   "date": "2026-12-18"
