@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "market_usd": "5020.0",
-    "market_krw": "3.7682",
-    "cbm_market_usd": "3660.0",
-    "cbm_market_krw": "2.7473",
-    "remit_usd": "3926.19",
-    "remit_krw": "2.9471",
-    "cbm_ref_usd": "2100.0",
-    "cbm_ref_krw": "1.5763"
-  },
-  {
     "date": "2026-11-20",
     "market_usd": "5100.0",
     "market_krw": "3.8318",
@@ -320,6 +309,17 @@
   },
   {
     "date": "2026-12-18",
+    "market_usd": "5380.0",
+    "market_krw": "4.0061",
+    "cbm_market_usd": "3660.0",
+    "cbm_market_krw": "2.7253",
+    "remit_usd": "3926.19",
+    "remit_krw": "2.9236",
+    "cbm_ref_usd": "2100.0",
+    "cbm_ref_krw": "1.5637"
+  },
+  {
+    "date": "2026-12-19",
     "market_usd": 5380.0,
     "market_krw": 4.0061,
     "cbm_market_usd": 3660.0,
