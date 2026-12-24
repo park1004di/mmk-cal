@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-24T13:55:26+06:30",
+  "updated_at": "2026-12-24T15:39:18+06:30",
   "world": {
-    "usd_per_oz": 3646.51,
-    "change": 23.42,
-    "usd_per_gram": 117.24,
-    "usd_per_kyattha": 1944.81
+    "usd_per_oz": 3660.13,
+    "change": 13.62,
+    "usd_per_gram": 117.68,
+    "usd_per_kyattha": 1952.07
   },
   "myanmar": [
     {
       "code": "16peye",
       "name": "16 Pe Ye",
-      "buy": 10760000.0,
-      "sell": 10860000.0,
+      "buy": 10780000.0,
+      "sell": 10880000.0,
       "buy_change": 20000.0,
       "sell_change": 20000.0
     },
     {
       "code": "15peye",
       "name": "15 Pe Ye",
-      "buy": 10120000.0,
-      "sell": 10220000.0,
-      "buy_change": -20000.0,
-      "sell_change": -20000.0
+      "buy": 10140000.0,
+      "sell": 10240000.0,
+      "buy_change": 20000.0,
+      "sell_change": 20000.0
     },
     {
       "code": "new-16peye",
       "name": "New 16 Pe Ye",
-      "buy": 10590000.0,
-      "sell": 10690000.0,
+      "buy": 10610000.0,
+      "sell": 10710000.0,
       "buy_change": 20000.0,
       "sell_change": 20000.0
     },
     {
       "code": "new-15peye",
       "name": "New 15 Pe Ye",
-      "buy": 9960000.0,
-      "sell": 10060000.0,
-      "buy_change": -20000.0,
-      "sell_change": -20000.0
+      "buy": 9980000.0,
+      "sell": 10080000.0,
+      "buy_change": 20000.0,
+      "sell_change": 20000.0
     }
   ],
   "date": "2026-12-24"
