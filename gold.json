@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:39:18+06:30",
+  "updated_at": "2026-12-24T16:33:01+06:30",
   "world": {
     "usd_per_oz": 3660.13,
     "change": 13.62,
@@ -10,35 +10,35 @@
     {
       "code": "16peye",
       "name": "16 Pe Ye",
-      "buy": 10780000.0,
-      "sell": 10880000.0,
+      "buy": 10800000.0,
+      "sell": 10900000.0,
       "buy_change": 20000.0,
       "sell_change": 20000.0
     },
     {
       "code": "15peye",
       "name": "15 Pe Ye",
-      "buy": 10140000.0,
-      "sell": 10240000.0,
+      "buy": 10160000.0,
+      "sell": 10260000.0,
       "buy_change": 20000.0,
       "sell_change": 20000.0
     },
     {
       "code": "new-16peye",
       "name": "New 16 Pe Ye",
-      "buy": 10610000.0,
-      "sell": 10710000.0,
+      "buy": 10630000.0,
+      "sell": 10730000.0,
       "buy_change": 20000.0,
       "sell_change": 20000.0
     },
     {
       "code": "new-15peye",
       "name": "New 15 Pe Ye",
-      "buy": 9980000.0,
-      "sell": 10080000.0,
+      "buy": 10000000.0,
+      "sell": 10100000.0,
       "buy_change": 20000.0,
       "sell_change": 20000.0
     }
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-25"
 }
