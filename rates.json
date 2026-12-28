@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "card": {
     "usdKrw": 1333.8,
     "feePct": 2.5
@@ -30,7 +30,7 @@
       "key": "cbm_ref",
       "name": "중앙은행 기준환율",
       "desc": "CBM 공식 기준 고시환율",
-      "mmkPerUsd": 2098.92,
+      "mmkPerUsd": 2098.87,
       "mmkPerKrw": 1.5736
     }
   ]
