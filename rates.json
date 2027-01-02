@@ -1,7 +1,7 @@
 {
   "updated": "2027-01-02",
   "card": {
-    "usdKrw": 1329.7,
+    "usdKrw": 1329.8,
     "feePct": 2.5
   },
   "items": [
@@ -9,8 +9,8 @@
       "key": "market",
       "name": "환전소 예상 환율",
       "desc": "현지 환전소 적용 예상 환율",
-      "mmkPerUsd": 5480.0,
-      "mmkPerKrw": 4.1213
+      "mmkPerUsd": 5520.0,
+      "mmkPerKrw": 4.151
     },
     {
       "key": "cbm_market",
@@ -24,14 +24,14 @@
       "name": "해외송금 환율",
       "desc": "송금업체 적용 환율 (참고용)",
       "mmkPerUsd": 3926.19,
-      "mmkPerKrw": 2.9528
+      "mmkPerKrw": 2.9525
     },
     {
       "key": "cbm_ref",
       "name": "중앙은행 기준환율",
       "desc": "CBM 공식 기준 고시환율",
-      "mmkPerUsd": 2100.0,
-      "mmkPerKrw": 1.5793
+      "mmkPerUsd": 2099.71,
+      "mmkPerKrw": 1.579
     }
   ]
 }
